@@ -6,7 +6,7 @@
 <!-- Typing line -->
 <p align="center">
   <a href="https://github.com/msamikassem">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00C6FF&center=true&vCenter=true&width=600&lines=Designing+PCBs+from+scratch+%F0%9F%94%A7;Writing+bare-metal+%2B+RTOS+firmware+%E2%9A%A1;Building+drones+and+robots+%F0%9F%9A%81;Making+hardware+sense+and+react+%F0%9F%A4%96" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00C6FF&center=true&vCenter=true&width=600&lines=Designing+PCBs+from+scratch;Writing+bare-metal+%2B+RTOS+firmware;Building+drones+and+robots;Making+hardware+sense+and+react" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -60,12 +60,31 @@ I'm a **mechatronics student** who likes building things from the board up: desi
   </tr>
 </table>
 
+## More projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/msamikassem/turtlesim_catch">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=msamikassem&repo=turtlesim_catch&theme=tokyonight&hide_border=true&border_radius=10" alt="turtlesim_catch repo card"/>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <b>turtlesim_catch: ROS 2 catch game</b><br/><br/>
+      One turtle hunts down randomly spawned targets<br/>
+      C++ node with <b>rclcpp</b> on <b>ROS 2 Jazzy</b><br/>
+      Topics, services, timers, parameters, launch files<br/>
+      Proportional controller for distance and heading
+    </td>
+  </tr>
+</table>
+
 ---
 
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,linux,git,github&theme=dark" alt="Skill icons"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,ros,linux,git,github&theme=dark" alt="Skill icons"/>
 </p>
 
 <p align="center">
@@ -78,6 +97,7 @@ I'm a **mechatronics student** who likes building things from the board up: desi
 
 <p align="center">
   <b>Embedded:</b> SPI · UART · PWM · Interrupts · USB CDC · Sensor fusion<br/>
+  <b>Robotics:</b> ROS 2 · Topics &amp; services · Launch files · Feedback control<br/>
   <b>Hardware:</b> Schematic capture · 4-layer layout · Power design · Bring-up &amp; debugging
 </p>
 
