@@ -102,7 +102,7 @@ I'm a **mechatronics student** who likes building things from the board up: desi
 
 <!-- Footer -->
 <p align="center">
-  <i>Always happy to talk about embedded systems, robotics or drones ✈️</i>
+  <i>Always happy to talk about embedded systems, robotics or drones</i>
 </p>
 
 <p align="center">
